@@ -1,4 +1,5 @@
 <?php
+session_start();
 include './controls/fetchProduct.php';
 ?>
 <!DOCTYPE html>
